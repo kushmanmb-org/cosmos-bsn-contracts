@@ -34,7 +34,7 @@ require (
 	github.com/babylonlabs-io/babylon-sdk/x v0.0.0-20250813023217-42b5045e395f
 	github.com/babylonlabs-io/babylon/v3 v3.0.0-snapshot.250805a
 	github.com/btcsuite/btcd v0.24.2
-	github.com/cometbft/cometbft v0.38.17
+	github.com/cometbft/cometbft v0.38.21
 	github.com/cosmos/ibc-go/v10 v10.3.0
 )
 
