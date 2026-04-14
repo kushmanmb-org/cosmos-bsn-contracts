@@ -67,7 +67,7 @@ cosmwasm-vm = { version = "2.1.4", default-features = false, features = [
 ] }
 assert_matches = "1"
 criterion = { version = "0.5.0" }
-rand = "0.8.5"
+rand = "0.9.3"
 pbjson-types = "0.7.0"
 thousands = "0.2.0"
 
